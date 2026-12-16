@@ -1,0 +1,2 @@
+Model,MSE,Pearson,Spearman,CI
+CNN,0.673,0.781,0.781,0.799
