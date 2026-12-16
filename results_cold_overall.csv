@@ -1,0 +1,4 @@
+Model,MSE,Pearson,Spearman,CI,Time_s
+Ridge,0.84,0.715,0.707,0.759,8
+RandomForest,0.62,0.804,0.806,0.812,1264
+XGBoost,0.607,0.81,0.807,0.81,43
