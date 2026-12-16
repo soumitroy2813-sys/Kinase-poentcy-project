@@ -1,0 +1,2 @@
+Model,MSE,Pearson,Spearman,CI
+MLP,0.483,0.847,0.847,0.835
