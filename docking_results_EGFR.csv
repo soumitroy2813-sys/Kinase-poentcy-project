@@ -1,0 +1,7 @@
+Drug,Role,Vina_kcal_mol,LigEff,Heavy_atoms,Pred_pIC50,Centroid_dist_to_crystal_A,Hinge_dist_A
+PONATINIB,candidate,-10.267,0.263,39,7.09,3.48,5.45
+PAZOPANIB,candidate,-9.186,0.296,31,7.11,5.51,7.98
+REGORAFENIB,candidate,-9.11,0.276,33,6.93,5.35,3.91
+AXITINIB,candidate,-8.705,0.311,28,7.46,1.48,3.92
+ERLOTINIB,control,-7.662,0.264,29,7.49,2.99,4.22
+HYDRALAZINE,negative,-6.598,0.55,12,7.18,5.41,8.47
