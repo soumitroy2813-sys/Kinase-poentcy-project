@@ -1,0 +1,101 @@
+{
+  "finished_utc": "2026-12-16T08:12:04.340265+00:00",
+  "python": "3.13.18",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "torch": "2.14.1+cu130",
+    "rdkit": "2026.9.3",
+    "meeko": "0.8.0",
+    "biopython": "1.88",
+    "chembl_webresource_client": "0.10.9"
+  },
+  "vina": "AutoDock Vina v1.2.5",
+  "seed": 42,
+  "data": {
+    "raw_rows": 33847,
+    "clean_rows": 33772,
+    "pIC50_range": [
+      3,
+      12
+    ],
+    "removed_below": 74,
+    "removed_above": 1,
+    "cold_split": {
+      "train": 23652,
+      "valid": 3400,
+      "test": 6720
+    },
+    "scaffold_split": {
+      "train": 27188,
+      "test": 6584
+    }
+  },
+  "config": {
+    "ridge_alpha": 10.0,
+    "rf": {
+      "n_estimators": 200,
+      "max_depth": 20,
+      "max_features": "sqrt",
+      "n_jobs": -1,
+      "random_state": 42
+    },
+    "xgb": {
+      "n_estimators": 400,
+      "max_depth": 7,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.5,
+      "n_jobs": -1,
+      "random_state": 42
+    },
+    "mlp": {
+      "hidden": [
+        1024,
+        256
+      ],
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch": 256,
+      "max_epochs": 100,
+      "patience": 10,
+      "lr_factor": 0.5,
+      "lr_patience": 3
+    },
+    "cnn": {
+      "max_smiles": 120,
+      "max_protein": 1000,
+      "emb": 64,
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch": 128,
+      "max_epochs": 60,
+      "patience": 8,
+      "lr_factor": 0.5,
+      "lr_patience": 3
+    },
+    "docking": {
+      "pdb_id": "1M17",
+      "box": 22,
+      "exhaustiveness": 32,
+      "num_modes": 9,
+      "seed": 42
+    },
+    "docking_center": [
+      22.014,
+      0.253,
+      52.794
+    ],
+    "crystal_ligand": "AQ4"
+  },
+  "epochs": {
+    "mlp": 51,
+    "cnn": 38
+  }
+}
