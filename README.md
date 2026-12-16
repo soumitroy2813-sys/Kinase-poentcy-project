@@ -1,5 +1,3 @@
-# Kinase-poentcy-project
-# by SOUMIT ROY 
 # Kinase Inhibitor Potency Prediction and EGFR Docking Assessment
 
 Predicts pIC50 for drug-kinase pairs from drug structure and protein sequence, compares five models, and checks selected EGFR candidates by docking.
