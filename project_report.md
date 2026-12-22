@@ -3,8 +3,8 @@
 **Soumit Roy**
 Registration No. 25PG00101
 MSc Bioinformatics and Biotechnology, Chanakya University
-Supervisor: [add supervisor name]
-16 December 2026
+Supervisor: [Pradeep B Keshavanarayana]
+24th December 2026
 
 ## Abstract
 
