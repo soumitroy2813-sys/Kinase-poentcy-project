@@ -46,7 +46,7 @@ The MLP has the lowest cold-drug error. Ridge, Random Forest, XGBoost and MLP re
 
 ## Reproduce
 
-1. Open `notebooks/kinase_pipeline.ipynb` in Colab with a T4 GPU and run all cells.
+1. Open `kinase_pipeline.ipynb` in Colab with a T4 GPU and run all cells.
 2. Outputs are written to `AI_ML_Final/clean_run/` on Drive. Package versions are in the run manifest.
 3. GPU training is not exactly repeatable; the CNN changed slightly between runs.
 
